@@ -1,0 +1,5 @@
+- [安装](https://github.com/MFunction96/MFBlogReactRedux/wiki/安装说明)
+- [概述](https://github.com/MFunction96/MFBlogReactRedux/wiki/安装说明)
+- [依赖](https://github.com/MFunction96/MFBlogReactRedux/wiki/安装依赖)
+- [普通安装](https://github.com/MFunction96/MFBlogReactRedux/wiki/普通安装)
+- [开发者安装](https://github.com/MFunction96/MFBlogReactRedux/wiki/开发者安装)
