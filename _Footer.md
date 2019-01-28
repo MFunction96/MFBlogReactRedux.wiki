@@ -1,5 +1,3 @@
-Powered by **ASP.NET Core 2.0**
-
-Copyright &copy; MFunction 2016 - 2018
+Copyright &copy; MFunction 2016 - 2019
 
 All Right Reserved
